@@ -133,3 +133,26 @@ hr {
 .song audio::-webkit-media-controls-panel {
     background-color: #1db954;
 }
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #1db954;
+    color: black;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #333;
+}
+
+tr:nth-child(even) {
+    background-color: #252525;
+}
+
+tr:hover {
+    background-color: #353535;
+}
